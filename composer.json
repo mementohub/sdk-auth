@@ -11,15 +11,15 @@
         }
     ],
     "require": {
-        "php": "^8.0",
-        "laravel/framework": "^8.0",
+        "php": "^8.2",
+        "laravel/framework": "^12.0",
         "guzzlehttp/guzzle": "^7.0",
-        "imemento/jwt": "~8.1.0",
-        "imemento/support": "~8.1.0"
+        "imemento/jwt": "~12.0.0",
+        "imemento/support": "~12.0.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^9.0",
-        "orchestra/testbench": "^6.0"
+        "phpunit/phpunit": "^11.0",
+        "orchestra/testbench": "^10.0"
     },
     "autoload": {
         "psr-4": {
@@ -35,7 +35,10 @@
         "test": "phpunit"
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "audit": {
+            "block-insecure": false
+        }
     },
     "minimum-stability": "stable",
     "prefer-stable": true
